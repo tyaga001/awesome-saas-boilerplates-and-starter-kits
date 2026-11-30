@@ -130,6 +130,8 @@ Browse the available boilerplates and starter kits by category:
 
 ### Other / Multi-framework
 
+- [Zelo](https://github.com/JinPen-G/Zelo) - TypeScript, NestJS, React, MySQL; open-source multi-tenant SaaS foundation with organizational RBAC, subscriptions, a shared admin console, and pluggable business Cores.
+
 - [SYNDROM](https://syndrom.io/) - Angular/NestJS SaaS Boilerplate
 - [BoilerCode](https://boilercode.co/) - SaaS Boilerplate
 - [Scale Safe](https://scalesafe.app/) - SaaS Boilerplate
