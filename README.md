@@ -48,6 +48,7 @@ Browse the available boilerplates and starter kits by category:
 - [SaasRock](https://saasrock.com) - Next.js
 - [Usenextbase](https://usenextbase.com) - Next.js
 - [Robuste](https://robuste.dev) - Ship fast Stay robuste.
+- [LaunchSaaS](https://launchsaas.dev) - Next.js, Supabase, Stripe; copy-in packages, each with an agent skill for Claude Code
 
 ### React
 
