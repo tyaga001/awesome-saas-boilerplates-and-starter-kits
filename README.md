@@ -56,6 +56,7 @@ Browse the available boilerplates and starter kits by category:
 - [OpenSaaS.sh](https://OpenSaaS.sh/) - React, NodeJS, Prisma, Stripe
 - [AWS + React SaaS Template](https://github.com/SimonHoiberg/saas-template) - React, AWS
 - [Serverless SaaS](https://serverless.page) - React, serverless
+- [Kernlift](https://kernlift.dev) - TanStack Start, React, TypeScript, Cloudflare Workers/Node, Drizzle (SQLite/D1/Postgres), Better Auth, 5 payment gateways, AI routing ([MIT starter](https://github.com/kernlift/kernlift-free))
 
 ### Vue.js
 
